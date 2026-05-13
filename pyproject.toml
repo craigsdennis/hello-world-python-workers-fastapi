@@ -1,0 +1,15 @@
+[project]
+name = "hello-world-python-worker"
+version = "0.1.0"
+description = "A Hello World Python Worker using FastAPI on Cloudflare Workers"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+]
+
+[dependency-groups]
+dev = [
+    "workers-py",
+    "workers-runtime-sdk"
+]

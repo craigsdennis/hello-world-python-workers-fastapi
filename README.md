@@ -1,5 +1,7 @@
 # Hello World Python Worker
 
+[<img src="https://img.youtube.com/vi/cB9QzDCs6RQ/0.jpg">](https://youtu.be/cB9QzDCs6RQ "Run Python on Cloudflare's planetary network")
+
 A minimal Cloudflare Worker built with **FastAPI** and Python. It greets you. That's it. No spam.
 
 ## What it does
